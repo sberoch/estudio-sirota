@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es-ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto - Estudio Contable Sirota</title>
+  <meta name="description" content="Contacta a Estudio Contable Sirota. Guemes 2132, Merlo, Buenos Aires. Tel: +54 9 11 5577 0371.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="header-inner">
+      <a href="index.html" class="logo-link">
+        <img src="https://lirp.cdn-website.com/92a5ebcd/dms3rep/multi/opt/logo-01-fa7cb9cf-1920w.png" alt="Estudio Contable Sirota" class="logo">
+      </a>
+
+      <button class="hamburger" id="hamburger" aria-label="Abrir menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav" id="nav">
+        <ul class="nav-list">
+          <li class="nav-item"><a href="index.html">Inicio</a></li>
+          <li class="nav-item has-submenu">
+            <a href="servicios.html">Nuestros servicios <svg class="chevron" width="10" height="6" viewBox="0 0 10 6"><path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></a>
+            <ul class="submenu">
+              <li><a href="servicios.html#contabilidad">Contabilidad General</a></li>
+              <li><a href="servicios.html#impuestos">Liquidacion de Impuestos</a></li>
+              <li><a href="servicios.html#societario">Asesoramiento Societario</a></li>
+              <li><a href="servicios.html#sueldos">Liquidacion de Sueldos</a></li>
+              <li><a href="servicios.html#fiscal">Planificacion Fiscal</a></li>
+              <li><a href="servicios.html#auditoria">Auditoria Contable</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a href="contacto.html">Contacto</a></li>
+        </ul>
+        <a href="https://wa.me/5491155770371?text=Hola%20quisiera%20consultar%20sobre%20" class="nav-cta" target="_blank" rel="noopener">Consultanos</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Compact Hero -->
+  <section class="hero hero-compact">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <span class="hero-label">Estamos para ayudarte</span>
+      <h1><em>Contactanos</em></h1>
+    </div>
+  </section>
+
+  <!-- Combined Advisory + Form Section -->
+  <section class="section-contact-split">
+    <div class="container">
+      <div class="contact-split-grid">
+
+        <!-- Left: Advisory -->
+        <div class="contact-split-left" data-reveal>
+          <span class="section-label">Importante</span>
+          <h2 class="advisory-heading">Tene siempre en cuenta</h2>
+          <div class="advisory-points">
+            <p>Trabaja con profesionales en Ciencias Economicas y verifica que se encuentren matriculados.</p>
+            <p>Los gestores y profesionales de otras areas no estan capacitados para resolver temas contables e impositivos de forma integral.</p>
+            <p>Una buena asesoria contable protege tu patrimonio y te permite crecer con seguridad.</p>
+          </div>
+
+          <div class="contact-split-info">
+            <h3 class="contact-title">Datos de contacto</h3>
+            <p>Guemes 2132, Merlo, Buenos Aires (1718)</p>
+            <p><a href="tel:+5491155770371">+54 9 11 5577 0371</a></p>
+            <p><a href="mailto:estudiocontablesirota@gmail.com">estudiocontablesirota@gmail.com</a></p>
+            <p class="contact-split-hours">Lunes a Viernes &middot; 9:00 a 13:00 &middot; 14:00 a 17:00</p>
+          </div>
+        </div>
+
+        <!-- Right: Form -->
+        <div class="contact-split-right" data-reveal="right">
+          <span class="section-label">Escribinos</span>
+          <h2 class="form-heading">Dejanos tu consulta</h2>
+          <form class="contact-form" id="contactForm">
+            <div class="form-group">
+              <label for="nombre">Nombre y Apellido</label>
+              <input type="text" id="nombre" name="nombre" required>
+            </div>
+            <div class="form-group">
+              <label for="telefono">Telefono</label>
+              <input type="tel" id="telefono" name="telefono">
+            </div>
+            <div class="form-group">
+              <label for="email">E-mail</label>
+              <input type="email" id="email" name="email" required>
+            </div>
+            <div class="form-group">
+              <label for="mensaje">Mensaje</label>
+              <textarea id="mensaje" name="mensaje" rows="4" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-submit">Enviar <svg class="btn-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg></button>
+            <p class="form-message form-success" id="formSuccess">Gracias por tu mensaje. Te responderemos a la brevedad.</p>
+            <p class="form-message form-error" id="formError">Se produjo un error al enviar tu mensaje. Intenta nuevamente.</p>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <p>Copyright &copy; 2026 Estudio Contable Sirota | <a href="#">Aviso legal</a></p>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Floating Button -->
+  <a href="https://wa.me/5491155770371?text=Hola%20quisiera%20consultar%20sobre%20" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Contactar por WhatsApp">
+    <svg viewBox="0 0 32 32" fill="white" width="28" height="28">
+      <path d="M16.004 0h-.008C7.174 0 0 7.176 0 16c0 3.5 1.128 6.744 3.046 9.378L1.054 31.29l6.118-1.958C9.704 30.878 12.71 32 16.004 32 24.826 32 32 24.822 32 16S24.826 0 16.004 0zm9.32 22.616c-.39 1.1-1.932 2.014-3.17 2.28-.848.18-1.956.324-5.684-1.222-4.772-1.978-7.838-6.81-8.076-7.126-.228-.316-1.918-2.554-1.918-4.872s1.214-3.456 1.644-3.928c.39-.428 1.026-.642 1.636-.642.198 0 .376.01.536.018.43.02.646.046.93.72.354.84 1.218 2.97 1.326 3.186.11.216.222.508.076.798-.136.298-.256.43-.472.678-.216.248-.422.438-.638.706-.198.232-.42.48-.18.942.24.454 1.068 1.762 2.294 2.854 1.578 1.404 2.908 1.838 3.32 2.04.314.152.688.132.936-.132.314-.338.702-.898 1.098-1.45.282-.394.638-.444.982-.298.35.138 2.218 1.046 2.598 1.236.38.192.634.286.728.45.092.164.092.95-.298 2.05z"/>
+    </svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
